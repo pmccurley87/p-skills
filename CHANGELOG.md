@@ -1,5 +1,10 @@
 # Changelog
 
+## [2026-11-30]
+
+### pm v2.25.0
+- Added `t3-close`: closes out a T3 Code thread. It checks for anything left to do (uncommitted or unmerged work, failed or running deployments, promised steps, open questions) and lists it instead of closing. When nothing is left it settles the thread; with `announce` it first posts one release line to #project-management, unless the change was already posted.
+
 ## [2026-11-24]
 
 ### pm v2.24.0
