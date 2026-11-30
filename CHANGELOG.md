@@ -2,6 +2,10 @@
 
 ## [2026-11-30]
 
+### pm v2.26.0
+- Added `create-jira`: creates (or reuses) a Jira ticket covering the work in the current thread, assigns it to you, moves it onto the team board in Next up (never the backlog, verified by reads) and names the thread after it.
+- `t3-close` now marks the paired Jira ticket Done (with a one-line comment) once nothing is left to do, before settling. Run `create-jira` and `t3-close announce` together to ticket, announce and close a finished worktree in one go.
+
 ### pm v2.25.0
 - Added `t3-close`: closes out a T3 Code thread. It checks for anything left to do (uncommitted or unmerged work, failed or running deployments, promised steps, open questions) and lists it instead of closing. When nothing is left it settles the thread; with `announce` it first posts one release line to #project-management, unless the change was already posted.
 
